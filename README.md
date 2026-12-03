@@ -13,23 +13,23 @@ I'm hoping to spend more time on working and learning how to build systems, embe
 <br>
 
 Besides of getting through all of the above mumbo jumbo technical stuff, my other U30 goals include - and not limited to:
-- getting >225Lb bench press, >300Lb Squat, and >325Lb Deadlift PRs 🫪 (80% there hehe)
-- reading more books 📚 (fictional and maybe some technical ones)
-- cook and eat as many things I can get my hands on 🍳
-- perhaps picking up some new non-computer hobbies or dive into more rabbit holes 🔎!
+-[ ] getting >225Lb bench press, >300Lb Squat, and >325Lb Deadlift PRs 🫪 (80% there hehe)
+ [ ]- reading more books 📚 (fictional and maybe some technical ones)
+ [ ]- cook and eat as many things I can get my hands on 🍳
+ [ ]- perhaps picking up some new non-computer hobbies or dive into more rabbit holes 🔎!
 
 ---
 ## What I've been focusing on
 
 <table align="center" border="0">
     <td align="center">
-      <strong>Some languages I've been trying to keep up to date</strong><br/><br/>
+      <strong>I'm keeping up to date on these PLs</strong><br/><br/>
       <a href="https://go-skill-icons.vercel.app">
         <img src="https://go-skill-icons.vercel.app/api/icons?i=python,go,lua,rust"/>
       </a>
     </td>
     <td align="center">
-      <strong>Some tools that I carry in my pocket</strong><br/><br/>
+      <strong>Some trusty tools I carry in my pocket</strong><br/><br/>
       <a href="https://go-skill-icons.vercel.app">
         <img src="https://go-skill-icons.vercel.app/api/icons?i=kubernetes,grafana,prometheus,bash"/>
       </a>
