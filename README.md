@@ -10,29 +10,29 @@
 </p>
 
 <p align="center">
-  Besides all of this goal on learning all of this mumbo jumbo technical stuff, my other goals include - and not limited to: getting 225Lb bench press, 300Lb Squat, and 325Lb Deadlift PRs 🫪; reading more books (fictional and maybe some technical ones); cook and eat as many things I can get my hands on 🍳; perhaps picking up some new interests or dive into more rabbit holes 🔎!
+  Besides of getting through all of the above mumbo jumbo technical stuff, my other U30 goals include - and not limited to:
+    <label><input type="checkbox">getting >225Lb bench press, >300Lb Squat, and >325Lb Deadlift PRs 🫪 (80% there hehe)</label><br>
+    <label><input type="checkbox">reading more books 📚 (fictional and maybe some technical ones)</label><br>
+    <label><input type="checkbox">cook and eat as many things I can get my hands on 🍳</label>
+    <label><input type="checkbox">perhaps picking up some new non-computer hobbies or dive into more rabbit holes 🔎!</label>
 </p>
 
 ---
 ## My Current Skills
 
 <table align="center" border="0">
-  <tr>
     <td align="center">
       <strong>Some Langs</strong><br/><br/>
       <a href="https://go-skill-icons.vercel.app">
         <img src="https://go-skill-icons.vercel.app/api/icons?i=python,go,lua"/>
       </a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <strong>Some Tech</strong><br/><br/>
       <a href="https://go-skill-icons.vercel.app">
         <img src="https://go-skill-icons.vercel.app/api/icons?i=kubernetes,grafana,prometheus"/>
       </a>
     </td>
-  </tr>
 </table>
 
 ---
