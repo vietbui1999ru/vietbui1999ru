@@ -13,10 +13,10 @@ I'm hoping to spend more time on working and learning how to build systems, embe
 <br>
 
 Besides of getting through all of the above mumbo jumbo technical stuff, my other U30 goals include - and not limited to:
-- [u] getting >225Lb bench press, >300Lb Squat, and >325Lb Deadlift PRs 🫪 (80% there hehe)
-- [b] reading more books 📚 (fictional and maybe some technical ones)
-- [p] cook and eat as many things I can get my hands on 🍳
-- [I] perhaps picking up some new non-computer hobbies or dive into more rabbit holes 🔎!
+- ↗ getting >225Lb bench press, >300Lb Squat, and >325Lb Deadlift PRs 🫪 (80% there hehe)
+- 📑 reading more books 📚 (fictional and maybe some technical ones)
+- 🍱 cook and eat as many things I can get my hands on 🍳
+- 💡 perhaps picking up some new non-computer hobbies or dive into more rabbit holes 🔎!
 
 ---
 ## What I've been focusing on
