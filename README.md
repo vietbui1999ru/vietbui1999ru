@@ -1,12 +1,16 @@
 # Hello random traveller 
 ---
-<p align="center">My name is Viet. I'm currently working as a Researcher and working towards my Computer Science MSC in University of Dayton. I completed my dual Bachelor's Degree in Computer Science and Applied Mathematics in Augustana College in May 2023.</p>
+<p align="center">I'm Viet 👋. Currently an Entry -> Middle Level Engineer working on integrating AI and scaling AI Infrastructure for a Tech Start-Up in 🇻🇳</p>
 
-<p align="center">I enjoy designing, building Mathematical Simulations, and how to apply Math in Computer Science and vice versa. Outside of academics and work, I participate in bodybuilding, (table) tennis, and triathlon for recreational purposes. My favorite hobbies include cooking, Lego, Video Games, and Mechanical Keyboards.
+<p align="center">I like to tinker with Computers and Servers, which has now boiled down to me trying to convince my family and friends to use my self-hosted services lol.
 </p>
 
 <p align="center">
-  You can actually catch me tinkering on my HomeLab to play around with various projects, ranging from full-stack, Machine Learning, DevOps, Networking, and blogging about my learning journey on <a href="https://vietbui1999ru.github.io">my personal website</a>
+  I'm hoping to spend more time on working and learning how to build systems, embedded softwares, & GPU graphics in the near future. I have a <a href="https://vietbui1999ru.github.io">thoughts garden</a>, which I should spend more time tending to because it feels so barren atm 🏜️.
+</p>
+
+<p align="center">
+  Besides all of this goal on learning all of this mumbo jumbo technical stuff, my other goals include - and not limited to: getting 225Lb bench press, 300Lb Squat, and 325Lb Deadlift PRs 🫪; reading more books (fictional and maybe some technical ones); cook and eat as many things I can get my hands on 🍳; perhaps picking up some new interests or dive into more rabbit holes 🔎!
 </p>
 
 ---
@@ -15,29 +19,17 @@
 <table align="center" border="0">
   <tr>
     <td align="center">
-      <strong>Languages</strong><br/><br/>
+      <strong>Some Langs</strong><br/><br/>
       <a href="https://go-skill-icons.vercel.app">
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=python,typescript,go,lua,ocaml,html,css,r"/>
-      </a>
-    </td>
-    <td align="center">
-      <strong>Full-Stack</strong><br/><br/>
-      <a href="https://go-skill-icons.vercel.app">
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=react,tanstack,bun,redis,mongodb,postgres,prisma"/>
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=python,go,lua"/>
       </a>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <strong>DevOps & Cloud</strong><br/><br/>
+      <strong>Some Tech</strong><br/><br/>
       <a href="https://go-skill-icons.vercel.app">
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=aws,kubernetes,terraform,ansible,grafana,prometheus,bash,n8n"/>
-      </a>
-    </td>
-    <td align="center">
-      <strong>Data Science/Analysis</strong><br/><br/>
-      <a href="https://go-skill-icons.vercel.app">
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=anaconda,pytorch,tensorflow,numpy,pyspark,scikitlearn,huggingface"/>
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=kubernetes,grafana,prometheus"/>
       </a>
     </td>
   </tr>
@@ -61,11 +53,6 @@
     <td align="center">
       <a href="https://github.com/vietbui1999ru">
         <img src="https://github.com/vietbui1999ru/vietbui1999ru/blob/main/images/github.png" alt="Viet Bui | Github" width="30px"/><br/>My Github
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://open.spotify.com/user/21zfnefkptclwec56htel2eei?si=95952038b33640a3">
-        <img src="https://github.com/vietbui1999ru/vietbui1999ru/blob/main/images/spotify.png" alt="Viet Bui | Spotify" width="30px"/><br/>My Spotify
       </a>
     </td>
     <td align="center">
