@@ -11,10 +11,12 @@
 
 <p align="center">
   Besides of getting through all of the above mumbo jumbo technical stuff, my other U30 goals include - and not limited to:
+  <p align="left">
     <label><input type="checkbox">getting >225Lb bench press, >300Lb Squat, and >325Lb Deadlift PRs 🫪 (80% there hehe)</label><br>
     <label><input type="checkbox">reading more books 📚 (fictional and maybe some technical ones)</label><br>
     <label><input type="checkbox">cook and eat as many things I can get my hands on 🍳</label>
     <label><input type="checkbox">perhaps picking up some new non-computer hobbies or dive into more rabbit holes 🔎!</label>
+  </p>
 </p>
 
 ---
