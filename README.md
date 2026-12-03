@@ -1,14 +1,17 @@
-# Hello random traveller 
+# Hello random traveller 🧙‍♂️ ♨️ ⛺
 ---
 
 ### I'm Viet 👋. 
 
 Currently an Entry -> Middle Level Engineer working on integrating AI and scaling AI Infrastructure for a Tech Start-Up in 🇻🇳
 <br>
+
 I like to tinker with Computers and Servers, which has now boiled down to me trying to convince my family and friends to use my self-hosted services lol.
 <br>
+
 I'm hoping to spend more time on working and learning how to build systems, embedded softwares, & GPU graphics in the near future. I have a [thoughts garden]("https://vietbui1999ru.github.io"), which I should spend more time tending to because it feels so barren atm 🏜️.
 <br>
+
 Besides of getting through all of the above mumbo jumbo technical stuff, my other U30 goals include - and not limited to:
 - getting >225Lb bench press, >300Lb Squat, and >325Lb Deadlift PRs 🫪 (80% there hehe)
 - reading more books 📚 (fictional and maybe some technical ones)
@@ -20,15 +23,15 @@ Besides of getting through all of the above mumbo jumbo technical stuff, my othe
 
 <table align="center" border="0">
     <td align="center">
-      <strong>Some Langs</strong><br/><br/>
+      <strong>Some languages I've been trying to keep up to date</strong><br/><br/>
       <a href="https://go-skill-icons.vercel.app">
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=python,go,lua"/>
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=python,go,lua,rust"/>
       </a>
     </td>
     <td align="center">
-      <strong>Some Tech</strong><br/><br/>
+      <strong>Some tools that I carry in my pocket</strong><br/><br/>
       <a href="https://go-skill-icons.vercel.app">
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=kubernetes,grafana,prometheus"/>
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=kubernetes,grafana,prometheus,bash"/>
       </a>
     </td>
 </table>
