@@ -1,26 +1,22 @@
 # Hello random traveller 
 ---
-<p align="center">I'm Viet 👋. Currently an Entry -> Middle Level Engineer working on integrating AI and scaling AI Infrastructure for a Tech Start-Up in 🇻🇳</p>
 
-<p align="center">I like to tinker with Computers and Servers, which has now boiled down to me trying to convince my family and friends to use my self-hosted services lol.
-</p>
+### I'm Viet 👋. 
 
-<p align="center">
-  I'm hoping to spend more time on working and learning how to build systems, embedded softwares, & GPU graphics in the near future. I have a <a href="https://vietbui1999ru.github.io">thoughts garden</a>, which I should spend more time tending to because it feels so barren atm 🏜️.
-</p>
-
-<p align="center">
-  Besides of getting through all of the above mumbo jumbo technical stuff, my other U30 goals include - and not limited to:
-  <p align="left">
-    <label><input type="checkbox">getting >225Lb bench press, >300Lb Squat, and >325Lb Deadlift PRs 🫪 (80% there hehe)</label><br>
-    <label><input type="checkbox">reading more books 📚 (fictional and maybe some technical ones)</label><br>
-    <label><input type="checkbox">cook and eat as many things I can get my hands on 🍳</label>
-    <label><input type="checkbox">perhaps picking up some new non-computer hobbies or dive into more rabbit holes 🔎!</label>
-  </p>
-</p>
+Currently an Entry -> Middle Level Engineer working on integrating AI and scaling AI Infrastructure for a Tech Start-Up in 🇻🇳
+<br>
+I like to tinker with Computers and Servers, which has now boiled down to me trying to convince my family and friends to use my self-hosted services lol.
+<br>
+I'm hoping to spend more time on working and learning how to build systems, embedded softwares, & GPU graphics in the near future. I have a [thoughts garden]("https://vietbui1999ru.github.io"), which I should spend more time tending to because it feels so barren atm 🏜️.
+<br>
+Besides of getting through all of the above mumbo jumbo technical stuff, my other U30 goals include - and not limited to:
+- getting >225Lb bench press, >300Lb Squat, and >325Lb Deadlift PRs 🫪 (80% there hehe)
+- reading more books 📚 (fictional and maybe some technical ones)
+- cook and eat as many things I can get my hands on 🍳
+- perhaps picking up some new non-computer hobbies or dive into more rabbit holes 🔎!
 
 ---
-## My Current Skills
+## What I've been focusing on
 
 <table align="center" border="0">
     <td align="center">
